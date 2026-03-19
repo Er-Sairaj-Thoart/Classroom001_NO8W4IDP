@@ -1,7 +1,2 @@
-# palindrome_no.py
-
-"""
-write code for palindrome no
-"""
-
-# Start coding below...
+print("Hello")
+"Wrong code for Palindrome no"
